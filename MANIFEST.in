@@ -1,0 +1,2 @@
+include AGENTS.md llms.txt validator.json LICENSE.md
+recursive-include tests *.py *.json

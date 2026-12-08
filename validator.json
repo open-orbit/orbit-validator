@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "implementationVersion": "0.1.0",
+  "supportedProfiles": [
+    {
+      "id": "ORBIT-PROFILE-STAGING",
+      "version": "0.1.0",
+      "schema": "src/orbit_validator/schemas/staging-exchange-0.1.0.schema.json",
+      "sha256": "c65f18f56e5afb07af58d4233714916d96c3d038f087272196d0a0d6e4a0c67f",
+      "source": "https://github.com/open-orbit/orbit/tree/3d482b856c3f8054cb501cc9f075d8e6a18c597b"
+    }
+  ],
+  "fixturesSource": "https://github.com/open-orbit/orbit/tree/3d482b856c3f8054cb501cc9f075d8e6a18c597b/examples/staging-exchange/0.1.0",
+  "entryPoints": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "readingList": "llms.txt",
+    "tests": "tests/test_validator.py"
+  },
+  "commands": {
+    "validate": "orbit-validator validate FILE",
+    "inspect": "orbit-validator inspect FILE",
+    "test": "python -m unittest discover -s tests -v"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "staging-area.json": [],
+  "duplicate-native-id.json": [
+    "id.duplicate"
+  ],
+  "missing-activity.json": [
+    "reference.unresolved"
+  ],
+  "wrong-source-kind.json": [
+    "reference.source-kind"
+  ],
+  "cyclic-precedence.json": [
+    "dependency.cycle"
+  ],
+  "repeated-precedence-pair.json": [
+    "id.duplicate"
+  ],
+  "cross-source-precedence.json": [
+    "reference.schedule-scope"
+  ],
+  "invalid-position.json": [
+    "schema.maxItems"
+  ]
+}

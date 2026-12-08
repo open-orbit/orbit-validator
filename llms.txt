@@ -1,0 +1,8 @@
+# ORBIT Validator
+
+> Offline Staging Exchange conformance and inspection.
+
+- [Project README](README.md)
+- [Agent instructions](AGENTS.md)
+- [Compatibility manifest](validator.json)
+- [Canonical specification](https://github.com/open-orbit/orbit)
